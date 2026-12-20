@@ -1,37 +1,53 @@
 <h1 align="center">Hi 👋, I'm Mahima Ransara</h1>
-<h3 align="center">A passionate frontend developer from Sri Lanka</h3>
+<h3 align="center">Student · Graphic Designer 🎨 · Developer 💻 · Home-lab builder 🐧</h3>
+<p align="center">📍 Polonnaruwa, Sri Lanka 🇱🇰</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mahimaransara&label=Profile%20views&color=0e75b6&style=flat" alt="mahimaransara" /> </p>
-
-<p align="left"> <a href="https://twitter.com/mahimaransara" target="blank"><img src="https://img.shields.io/twitter/follow/mahimaransara?logo=twitter&style=for-the-badge" alt="mahimaransara" /></a> </p>
-
-- 🔭 I’m currently working on **Personal Software Projects & Digital Solutions**
-
-- 🌱 I’m currently learning **Programming, Software Development, Artificial Intelligence (AI), Machine Learning, and Modern Web Technologies.**
-
-- 👯 I’m looking to collaborate on **Open-Source Projects & Creative Technologies**
-
-- 🤝 I’m looking for help with **Software Development & AI Integration**
-
-- 👨‍💻 All of my projects are available at [https://github.com/mahimaransara](https://github.com/mahimaransara)
-
-- 💬 Ask me about **Graphic Design, Photography, Video Editing & Technology**
-
-- 📫 How to reach me **mahimaransara2024@gmail.com**
-
-- ⚡ Fun fact **Turning creative ideas into digital experiences.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/mahimaransara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="mahimaransara" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/mahimaransara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mahimaransara" height="30" width="40" /></a>
-<a href="https://fb.com/mahimaransara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="mahimaransara" height="30" width="40" /></a>
-<a href="https://instagram.com/mahimaransara" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mahimaransara" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mahimaransara&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
+## 🎨 About me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mahimaransara&show_icons=true&locale=en&layout=compact" alt="mahimaransara" /></p>
+- 🖌️ I design **social media posts, posters, logos and photo edits** with **Adobe Photoshop** and Illustrator
+- 📸 I enjoy **photography and video editing**
+- 🏠 I built and run my own **home server on an Orange Pi 4 Pro**: NAS, private cloud, photo backup, media server and ad blocking, all self-hosted
+- 💻 I write small **Python and web tools** for my server: dashboards, a Telegram bot and hardware projects
+- 🌱 Currently learning **AI / machine learning and modern web development**
+- 👯 Open to collaborate on **design + tech projects**
+- 📫 Reach me at **mahimaransara2024@gmail.com**
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mahimaransara&show_icons=true&locale=en" alt="mahimaransara" /></p>
+## 🚀 Featured projects
+
+| Project | What it does |
+|---|---|
+| [🏠 orangepi-4-pro-homelab](https://github.com/mahimaransara/orangepi-4-pro-homelab) | My self-hosted home server: architecture, setup, security, backups and every problem I solved |
+| [🤖 orangepi-telegram-bot](https://github.com/mahimaransara/orangepi-telegram-bot) | Monitor and control the server from my phone through Telegram |
+| [🖼️ orangepi-npu-photo-tagger](https://github.com/mahimaransara/orangepi-npu-photo-tagger) | Tags my photos with the board's NPU (YOLOv5) and searches them from Telegram |
+| [🌐 orangepi-web-dashboard](https://github.com/mahimaransara/orangepi-web-dashboard) | An animated start page with live server stats |
+| [📟 orangepi-oled-dashboard](https://github.com/mahimaransara/orangepi-oled-dashboard) | A live status dashboard on a small OLED screen |
+| [📡 orangepi-nrf24-safe](https://github.com/mahimaransara/orangepi-nrf24-safe) | NRF24 radio driver with a safety guard that blocks transmitting without an antenna |
+
+## 🛠️ Design tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ps,ai,figma,blender" alt="Photoshop, Illustrator, Figma, Blender" />
+</p>
+
+## 💻 Dev & server stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,bash,html,css,js,linux,docker,git" alt="Python, Bash, HTML, CSS, JavaScript, Linux, Docker, Git" />
+</p>
+
+Self-hosted: Docker · Nextcloud · Immich · Jellyfin · AdGuard Home · Tailscale · OpenMediaVault
+
+## 🌐 Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/mahimaransara"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/mahimaransara"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.instagram.com/mahimaransara"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/mahimaransara"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+</p>
+
+<p align="center"><i>⚡ Turning creative ideas into digital experiences.</i></p>
