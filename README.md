@@ -3,6 +3,7 @@
 <p align="center">📍 Polonnaruwa, Sri Lanka 🇱🇰</p>
 
 <p align="center">
+  <a href="https://mahimaransara.github.io"><img src="https://img.shields.io/badge/Portfolio-mahimaransara.github.io-0e75b6?style=flat&logo=githubpages&logoColor=white" alt="Portfolio website" /></a>
   <img src="https://komarev.com/ghpvc/?username=mahimaransara&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
@@ -19,17 +20,31 @@
 
 ## 🚀 Featured projects
 
+### 🛡️ Security, DevOps & AI
+
 | Project | What it does |
 |---|---|
 | [🛡️ orangepi-soc-lab](https://github.com/mahimaransara/orangepi-soc-lab) | Mini SOC: Cowrie honeypot + Suricata IDS, MITRE ATT&CK mapping, Claude AI threat reports, Kali red-team playbook + detection scorecard |
 | [⚙️ orangepi-devops-platform](https://github.com/mahimaransara/orangepi-devops-platform) | Gitea + Actions CI/CD + container registry, k3s Kubernetes, Prometheus and Grafana on a 4 GB board |
 | [🤖 orangepi-mcp-server](https://github.com/mahimaransara/orangepi-mcp-server) | MCP server that lets Claude safely run my server: read-only tools, allowlisted actions, audit log |
+
+### 🏠 Home server
+
+| Project | What it does |
+|---|---|
 | [🏠 orangepi-4-pro-homelab](https://github.com/mahimaransara/orangepi-4-pro-homelab) | My self-hosted home server: architecture, setup, security, backups and every problem I solved |
 | [🤖 orangepi-telegram-bot](https://github.com/mahimaransara/orangepi-telegram-bot) | Monitor and control the server from my phone through Telegram |
-| [🖼️ orangepi-npu-photo-tagger](https://github.com/mahimaransara/orangepi-npu-photo-tagger) | Tags my photos with the board's NPU (YOLOv5) and searches them from Telegram |
 | [🌐 orangepi-web-dashboard](https://github.com/mahimaransara/orangepi-web-dashboard) | An animated start page with live server stats |
+
+### 🔌 Hardware & edge AI
+
+| Project | What it does |
+|---|---|
+| [🖼️ orangepi-npu-photo-tagger](https://github.com/mahimaransara/orangepi-npu-photo-tagger) | Tags my photos with the board's NPU (YOLOv5) and searches them from Telegram |
 | [📟 orangepi-oled-dashboard](https://github.com/mahimaransara/orangepi-oled-dashboard) | A live status dashboard on a small OLED screen |
 | [📡 orangepi-nrf24-safe](https://github.com/mahimaransara/orangepi-nrf24-safe) | NRF24 radio driver with a safety guard that blocks transmitting without an antenna |
+
+🎨 My poster and design work is on my [portfolio website](https://mahimaransara.github.io).
 
 ## 🛠️ Design tools
 
@@ -43,9 +58,9 @@
   <img src="https://skillicons.dev/icons?i=python,bash,html,css,js,linux,docker,kubernetes,git,grafana,prometheus" alt="Python, Bash, HTML, CSS, JavaScript, Linux, Docker, Kubernetes, Git, Grafana, Prometheus" />
 </p>
 
-Self-hosted: Docker · Nextcloud · Immich · Jellyfin · AdGuard Home · Tailscale · OpenMediaVault
+**Self-hosted:** Docker · Nextcloud · Immich · Jellyfin · Vaultwarden · SearXNG · AdGuard Home · Uptime Kuma · Scrutiny · Tailscale · OpenMediaVault
 
-Security & DevOps: Suricata · Cowrie · MITRE ATT&CK · Kali · Gitea Actions · k3s · Prometheus · Grafana · MCP · Claude API
+**Security & DevOps:** Suricata · Cowrie · MITRE ATT&CK · Kali · Gitea · Gitea Actions · k3s · Prometheus · Grafana · MCP · Claude API
 
 ## 🌐 Connect with me
 
