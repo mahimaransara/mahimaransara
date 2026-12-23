@@ -25,6 +25,7 @@
 | Project | What it does |
 |---|---|
 | [📄 ලියවිලි (liyawili)](https://github.com/mahimaransara/liyawili) | Documents app for Android in Sinhala, Tamil and English: keeps ID, passport and licence copies encrypted on the phone, prints them at the right size, scans papers. No server, about 0.5 MB |
+| [⌨️ singlish-keyboard](https://github.com/mahimaransara/singlish-keyboard) | Sinhala keyboard for Android: type with English letters and get Sinhala, with themes, shortcuts and one-hand or split layouts. No ads, no internet permission, about 0.3 MB |
 
 ### 🛡️ Security, DevOps & AI
 
